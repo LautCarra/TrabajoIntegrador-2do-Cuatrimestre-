@@ -37,4 +37,4 @@ Este trabajo integrador permite poner en práctica los conocimientos adquiridos 
 ✨ Trabajo Integrador – 2.º Cuatrimestre | 5.º 2.ª
 
 
-https://1drv.ms/p/c/e71722fe310f5f7f/IQDWhB9vZAQaQYOc84YwncbCAdoyn-JUHrY4BXG6bcovpsM?e=6erL5M
+https://canva.link/11byg96z7sskhvi
